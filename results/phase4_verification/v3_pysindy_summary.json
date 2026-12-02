@@ -1,0 +1,292 @@
+{
+  "total_time_s": 630.6,
+  "per_system_shifted": {
+    "Duffing": {
+      "always_on": {
+        "mean": -0.1552,
+        "ci95": [
+          -0.1594,
+          -0.1512
+        ]
+      },
+      "fixed_oracle": {
+        "mean": 0.0281,
+        "ci95": [
+          0.0265,
+          0.0297
+        ]
+      },
+      "phase2_audited": {
+        "mean": 0.0078,
+        "ci95": [
+          0.0054,
+          0.01
+        ]
+      },
+      "sindy_raw": {
+        "mean": 0.3049,
+        "ci95": [
+          0.302,
+          0.3078
+        ]
+      },
+      "sindy_safe": {
+        "mean": 0.3,
+        "ci95": [
+          0.2898,
+          0.3065
+        ]
+      },
+      "safe_accept_rate": 0.987,
+      "p_SafeSINDy_gt_Oracle": 3.0517578125e-05,
+      "p_SafeSINDy_gt_Phase2": 3.0517578125e-05,
+      "p_SafeSINDy_gt_RawSINDy": 0.6813240558830315
+    },
+    "Lorenz-Medium": {
+      "always_on": {
+        "mean": 0.0841,
+        "ci95": [
+          0.0775,
+          0.0905
+        ]
+      },
+      "fixed_oracle": {
+        "mean": 0.1341,
+        "ci95": [
+          0.1287,
+          0.1391
+        ]
+      },
+      "phase2_audited": {
+        "mean": 0.0876,
+        "ci95": [
+          0.0794,
+          0.0954
+        ]
+      },
+      "sindy_raw": {
+        "mean": 0.8113,
+        "ci95": [
+          0.8054,
+          0.8174
+        ]
+      },
+      "sindy_safe": {
+        "mean": 0.8113,
+        "ci95": [
+          0.8054,
+          0.8174
+        ]
+      },
+      "safe_accept_rate": 1.0,
+      "p_SafeSINDy_gt_Oracle": 3.0517578125e-05,
+      "p_SafeSINDy_gt_Phase2": 3.0517578125e-05,
+      "p_SafeSINDy_gt_RawSINDy": 1.0
+    },
+    "Lorenz-Short": {
+      "always_on": {
+        "mean": 0.1842,
+        "ci95": [
+          0.1823,
+          0.1862
+        ]
+      },
+      "fixed_oracle": {
+        "mean": 0.1852,
+        "ci95": [
+          0.1833,
+          0.1871
+        ]
+      },
+      "phase2_audited": {
+        "mean": 0.1801,
+        "ci95": [
+          0.1783,
+          0.1821
+        ]
+      },
+      "sindy_raw": {
+        "mean": 0.9852,
+        "ci95": [
+          0.9836,
+          0.9869
+        ]
+      },
+      "sindy_safe": {
+        "mean": 0.9852,
+        "ci95": [
+          0.9836,
+          0.9869
+        ]
+      },
+      "safe_accept_rate": 1.0,
+      "p_SafeSINDy_gt_Oracle": 3.0517578125e-05,
+      "p_SafeSINDy_gt_Phase2": 3.0517578125e-05,
+      "p_SafeSINDy_gt_RawSINDy": 1.0
+    },
+    "Pendulum-Fourier": {
+      "always_on": {
+        "mean": -0.2489,
+        "ci95": [
+          -0.2521,
+          -0.2459
+        ]
+      },
+      "fixed_oracle": {
+        "mean": 0.0021,
+        "ci95": [
+          0.0015,
+          0.0026
+        ]
+      },
+      "phase2_audited": {
+        "mean": -0.0036,
+        "ci95": [
+          -0.0037,
+          -0.0035
+        ]
+      },
+      "sindy_raw": {
+        "mean": 0.3591,
+        "ci95": [
+          0.3558,
+          0.3624
+        ]
+      },
+      "sindy_safe": {
+        "mean": 0.3591,
+        "ci95": [
+          0.3558,
+          0.3624
+        ]
+      },
+      "safe_accept_rate": 1.0,
+      "p_SafeSINDy_gt_Oracle": 3.0517578125e-05,
+      "p_SafeSINDy_gt_Phase2": 3.0517578125e-05,
+      "p_SafeSINDy_gt_RawSINDy": 1.0
+    },
+    "Pendulum-LargeFourier": {
+      "always_on": {
+        "mean": -0.163,
+        "ci95": [
+          -0.1707,
+          -0.1554
+        ]
+      },
+      "fixed_oracle": {
+        "mean": 0.0617,
+        "ci95": [
+          0.0571,
+          0.0662
+        ]
+      },
+      "phase2_audited": {
+        "mean": 0.0074,
+        "ci95": [
+          0.005,
+          0.0095
+        ]
+      },
+      "sindy_raw": {
+        "mean": 0.5008,
+        "ci95": [
+          0.4933,
+          0.5083
+        ]
+      },
+      "sindy_safe": {
+        "mean": 0.5008,
+        "ci95": [
+          0.4933,
+          0.5083
+        ]
+      },
+      "safe_accept_rate": 1.0,
+      "p_SafeSINDy_gt_Oracle": 3.0517578125e-05,
+      "p_SafeSINDy_gt_Phase2": 3.0517578125e-05,
+      "p_SafeSINDy_gt_RawSINDy": 1.0
+    },
+    "Pendulum-PolyMisspec": {
+      "always_on": {
+        "mean": -0.163,
+        "ci95": [
+          -0.1707,
+          -0.1554
+        ]
+      },
+      "fixed_oracle": {
+        "mean": 0.0617,
+        "ci95": [
+          0.0571,
+          0.0662
+        ]
+      },
+      "phase2_audited": {
+        "mean": 0.0074,
+        "ci95": [
+          0.005,
+          0.0095
+        ]
+      },
+      "sindy_raw": {
+        "mean": 0.0756,
+        "ci95": [
+          0.0206,
+          0.1172
+        ]
+      },
+      "sindy_safe": {
+        "mean": 0.1043,
+        "ci95": [
+          0.0689,
+          0.1385
+        ]
+      },
+      "safe_accept_rate": 0.556,
+      "p_SafeSINDy_gt_Oracle": 0.01507568359375,
+      "p_SafeSINDy_gt_Phase2": 0.00042724609375,
+      "p_SafeSINDy_gt_RawSINDy": 0.04730224609375
+    },
+    "VanDerPol": {
+      "always_on": {
+        "mean": -0.0887,
+        "ci95": [
+          -0.0938,
+          -0.0833
+        ]
+      },
+      "fixed_oracle": {
+        "mean": 0.0041,
+        "ci95": [
+          0.0035,
+          0.0047
+        ]
+      },
+      "phase2_audited": {
+        "mean": -0.004,
+        "ci95": [
+          -0.0042,
+          -0.0039
+        ]
+      },
+      "sindy_raw": {
+        "mean": 0.3294,
+        "ci95": [
+          0.325,
+          0.3335
+        ]
+      },
+      "sindy_safe": {
+        "mean": 0.3294,
+        "ci95": [
+          0.325,
+          0.3335
+        ]
+      },
+      "safe_accept_rate": 1.0,
+      "p_SafeSINDy_gt_Oracle": 3.0517578125e-05,
+      "p_SafeSINDy_gt_Phase2": 3.0517578125e-05,
+      "p_SafeSINDy_gt_RawSINDy": 1.0
+    }
+  }
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "Z3-1",
+    "title": "Automated counterexample refuting Phase 1 Theorem 3(iii) (LLC > 10*eps yet forall y': e' <= eps)",
+    "expected": "sat",
+    "result": "sat",
+    "passed": true,
+    "time_s": 0.0021,
+    "witness": {
+      "eps": "1",
+      "L_y": "1/2",
+      "f0": "0",
+      "K_path": "21/2",
+      "d": "1",
+      "f1": "0",
+      "y0": "0"
+    }
+  },
+  {
+    "id": "Z3-2",
+    "title": "Machine-checked proof of Theorem 3' 5-link hierarchy: e <= KMC <= Sec_all <= Sec_1NN <= SecF_1NN <= LLC",
+    "expected": "unsat",
+    "result": "unsat",
+    "passed": true,
+    "time_s": 0.041,
+    "witness": null
+  },
+  {
+    "id": "Z3-3a",
+    "title": "Exact biconditional proof: Certifiable Accept <==> sgn(f-s)*(c - (f+s)/2) >= r",
+    "expected": "unsat",
+    "result": "unsat",
+    "passed": true,
+    "time_s": 0.018,
+    "witness": null,
+    "formula": "sgn(f - s) * ((y_lo + y_hi)/2 - (f + s)/2) >= (y_hi - y_lo)/2"
+  },
+  {
+    "id": "Z3-3b",
+    "title": "Exact biconditional proof: Certifiable Reject <==> sgn(s-f)*(c - (f+s)/2) >= r",
+    "expected": "unsat",
+    "result": "unsat",
+    "passed": true,
+    "time_s": 0.0585,
+    "witness": null,
+    "formula": "sgn(s - f) * ((y_lo + y_hi)/2 - (f + s)/2) >= (y_hi - y_lo)/2"
+  },
+  {
+    "id": "Z3-4",
+    "title": "Machine-checked proof of Theorem 6: 3-Way minimax regret <= 2-Way minimax regret universally",
+    "expected": "unsat",
+    "result": "unsat",
+    "passed": true,
+    "time_s": 0.0004,
+    "witness": null
+  },
+  {
+    "id": "Z3-5",
+    "title": "Machine-checked proof of Theorem 7: Smooth f(x)=||x||^2 has W_loc(fwd)=0, W_sec>0, W_loc(rev)>0",
+    "expected": "unsat",
+    "result": "unsat",
+    "passed": true,
+    "time_s": 0.0016,
+    "witness": null
+  },
+  {
+    "id": "Z3-6",
+    "title": "Machine-checked proof of Theorem 8: Ville betting process positivity & supermartingale drift",
+    "expected": "unsat",
+    "result": "unsat",
+    "passed": true,
+    "time_s": 0.0013,
+    "witness": null
+  },
+  {
+    "id": "Z3-7",
+    "title": "Machine-checked proof (via Tarski QE) of Theorem 9 exact packing threshold: Certifiable Accept <==> L_y*rho_0 <= Delta_s / 2",
+    "expected": "unsat",
+    "result": "unsat",
+    "passed": true,
+    "time_s": 0.005,
+    "witness": null,
+    "formula": "L_y * rho_0 <= Delta_s / 2"
+  }
+]

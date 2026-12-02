@@ -1,0 +1,33 @@
+{
+  "total_time_s": 54.2,
+  "exp_a_max_old_viol": 1.0,
+  "exp_a_max_new_viol": 0.0,
+  "exp_b_post_selection": {
+    "n_streams": 6000,
+    "emp_E_Z": 0.00965,
+    "n_falsified": 402,
+    "falsification_rate": 0.067,
+    "nominal_one_sided_bound": 0.025,
+    "old_reuse_cond_type1": 0.02488,
+    "new_split_cond_type1": 0.00249,
+    "inflation_factor": 10.0,
+    "old_violates_ville": false,
+    "new_satisfies_ville": true,
+    "time_s": 5.5
+  },
+  "exp_c_bug03": {
+    "old_Ly": 4.8,
+    "new_Ly": 5.5,
+    "old_invalid_cert_rate": 0.219,
+    "new_invalid_cert_rate": 0.0,
+    "old_max_violation": 0.28658,
+    "new_max_violation": 0.0
+  },
+  "exp_c_bug04": {
+    "connector_max_true_grad": 3.3802,
+    "connector_max_old_buggy_grad": 10.1974,
+    "connector_max_new_fixed_grad": 3.3802,
+    "old_max_abs_err": 7.4998,
+    "new_max_abs_err": 1.88e-06
+  }
+}

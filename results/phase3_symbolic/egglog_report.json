@@ -1,0 +1,40 @@
+{
+  "tool": "egglog",
+  "saturation_time_s": 0.1431,
+  "domain_proofs": {
+    "affine_local_eq_pushforward": true,
+    "nullspace_drift_zero_cost": true,
+    "extracted_q1": "W_ot(c_loc(affine(Term(\"A\"))), Term(\"mu\"), Term(\"nu\"))",
+    "extracted_q2": "Term(\"0\")",
+    "extracted_q3": "Term(\"a\") * Term(\"e_s\") - Term(\"a\") * Term(\"e\")"
+  },
+  "deduplication": {
+    "n_input_candidates": 9,
+    "n_unique_eclasses": 4,
+    "eclasses": [
+      [
+        "f1_v1",
+        "f1_v2",
+        "f1_v3"
+      ],
+      [
+        "f1_v4_simple_packing",
+        "f1_v5_simple_packing_alt"
+      ],
+      [
+        "f2_v1",
+        "f2_v2",
+        "f2_v3"
+      ],
+      [
+        "f2_v4_naive_hoeffding"
+      ]
+    ],
+    "canonical_extracted": {
+      "f1_v1": "(Term(\"Ds\") + Term(\"lam\") * exp_t(Term(\"alpha\") * Term(\"Ds\") / Term(\"2\")) / Term(\"alpha\")) / Term(\"2\") / Term(\"Ly\")",
+      "f1_v4_simple_packing": "Term(\"Ds\") / Term(\"2\") / Term(\"Ly\")",
+      "f2_v1": "Term(\"2\") * Term(\"Ldel\") / Term(\"gamma\") * (Term(\"gamma\") + Term(\"sig\") * Term(\"sig\") / Term(\"gamma\"))",
+      "f2_v4_naive_hoeffding": "Term(\"2\") * Term(\"Ldel\") / (Term(\"gamma\") * Term(\"gamma\"))"
+    }
+  }
+}

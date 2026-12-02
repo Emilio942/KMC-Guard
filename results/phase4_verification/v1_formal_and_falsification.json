@@ -1,0 +1,156 @@
+{
+  "z3_extended": [
+    {
+      "id": "V1-1",
+      "description": "4-anchor KMC hierarchy (exact QF_LRA via R_i=L_y*d_i): y in [y_lo,y_hi] & e <= KMC_4 <= Sec_all_4 <= Sec_1NN_4",
+      "expected": "unsat",
+      "result": "unsat",
+      "passed": true,
+      "time_s": 0.00512,
+      "witness": null
+    },
+    {
+      "id": "V1-2a",
+      "description": "Noisy oracle check (|y_hat - y| <= eta): chosen error <= oracle_opt + 2*eta universally",
+      "expected": "unsat",
+      "result": "unsat",
+      "passed": true,
+      "time_s": 0.00087,
+      "witness": null
+    },
+    {
+      "id": "V1-2b",
+      "description": "Tightness witness for noisy oracle check: excess regret achieves exact 2*eta",
+      "expected": "sat",
+      "result": "sat",
+      "passed": true,
+      "time_s": 0.00067,
+      "witness": {
+        "eta": "1",
+        "f": "0",
+        "s": "-2",
+        "y": "-2",
+        "y_hat": "-1"
+      }
+    },
+    {
+      "id": "V1-2c",
+      "description": "NEW exact noisy-oracle 3-Way threshold: noisy check strictly beats 2-Way iff min(R_acc,R_rej) > lam + 2*eta",
+      "expected": "unsat",
+      "result": "unsat",
+      "passed": true,
+      "time_s": 0.0007,
+      "witness": null
+    },
+    {
+      "id": "V1-3a",
+      "description": "Lipschitz underestimation L_hat=(1-delta)L_y: excess error of certified Accept <= 2*delta*L_y*rho_0",
+      "expected": "unsat",
+      "result": "unsat",
+      "passed": true,
+      "time_s": 0.01315,
+      "witness": null
+    },
+    {
+      "id": "V1-3b",
+      "description": "Exact tightness witness for Lipschitz misspecification excess error == 2*delta*L_y*rho_0",
+      "expected": "sat",
+      "result": "sat",
+      "passed": true,
+      "time_s": 0.00191,
+      "witness": {
+        "f": "0",
+        "y0": "0",
+        "s": "-3",
+        "y": "-2",
+        "delta": "1/4",
+        "rho0": "1",
+        "Ly": "2"
+      }
+    },
+    {
+      "id": "V1-4a",
+      "description": "Z3 audit PhySO F2-VilleStop: strictly positive tau > 0 over gamma in (0,1], sig>0, Ldel>=2",
+      "expected": "unsat",
+      "result": "unsat",
+      "passed": true,
+      "time_s": 0.00085,
+      "witness": null
+    },
+    {
+      "id": "V1-4b",
+      "description": "Z3 audit SymRegg(2000g) F2-VilleStop: strictly positive tau > 0 over gamma in (0,1], sig>0, Ldel>=2",
+      "expected": "unsat",
+      "result": "unsat",
+      "passed": true,
+      "time_s": 0.00088,
+      "witness": null
+    },
+    {
+      "id": "V1-4c",
+      "description": "Z3 audit F2-VilleStop monotonicity: both PhySO and SymRegg(2000g) strictly decrease in gamma",
+      "expected": "unsat",
+      "result": "unsat",
+      "passed": true,
+      "time_s": 0.00149,
+      "witness": null
+    }
+  ],
+  "falsification_1m": {
+    "id": "V1-5",
+    "n_vectorized": 1000000,
+    "n_direct_kmc_calls": 20000,
+    "violations_interval": 0,
+    "violations_hierarchy": 0,
+    "violations_biconditional": 0,
+    "violations_kmc_py": 0,
+    "passed": true,
+    "time_s": 0.643
+  },
+  "ville_type1_10k": {
+    "id": "V1-6",
+    "total_streams": 10000,
+    "delta": 0.05,
+    "horizon": 250,
+    "per_distribution": {
+      "rademacher_mean0": {
+        "false_reject_rate": 0.012,
+        "two_sided_alarm_rate": 0.023,
+        "n_streams": 2000,
+        "horizon": 250,
+        "valid": true
+      },
+      "uniform_mean0": {
+        "false_reject_rate": 0.0105,
+        "two_sided_alarm_rate": 0.0215,
+        "n_streams": 2000,
+        "horizon": 250,
+        "valid": true
+      },
+      "skewed_mean0": {
+        "false_reject_rate": 0.0075,
+        "two_sided_alarm_rate": 0.0275,
+        "n_streams": 2000,
+        "horizon": 250,
+        "valid": true
+      },
+      "positive_margin_0.05": {
+        "false_reject_rate": 0.0055,
+        "two_sided_alarm_rate": 0.044,
+        "n_streams": 2000,
+        "horizon": 250,
+        "valid": true
+      },
+      "sparse_spikes_mean0": {
+        "false_reject_rate": 0.007,
+        "two_sided_alarm_rate": 0.013,
+        "n_streams": 2000,
+        "horizon": 250,
+        "valid": true
+      }
+    },
+    "passed": true,
+    "time_s": 0.07
+  },
+  "all_passed": true
+}

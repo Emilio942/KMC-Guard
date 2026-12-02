@@ -1,0 +1,191 @@
+{
+  "Cal-BayArea": {
+    "Oracle": 0.0285,
+    "AlwaysOn": -0.4561,
+    "Audited_KMC": 0.0026,
+    "Auto_v1": 0.0003,
+    "Auto_v2": 0.0034,
+    "v2_ci95": [
+      -0.0005,
+      0.0082
+    ],
+    "v2_hetero_route_frac": 0.2,
+    "p_v2_gt_v1": 0.904410446447852,
+    "p_v2_gt_AuditedKMC": 0.3968316446683058
+  },
+  "Cal-BubbleCrash-Target": {
+    "Oracle": 0.0053,
+    "AlwaysOn": -0.3548,
+    "Audited_KMC": -0.0007,
+    "Auto_v1": -0.0007,
+    "Auto_v2": -0.0007,
+    "v2_ci95": [
+      -0.0007,
+      -0.0006
+    ],
+    "v2_hetero_route_frac": 0.0,
+    "p_v2_gt_v1": 0.6892433166503906,
+    "p_v2_gt_AuditedKMC": 0.19053881459271688
+  },
+  "Cal-CentralCoast": {
+    "Oracle": 0.0223,
+    "AlwaysOn": -0.3161,
+    "Audited_KMC": -0.0058,
+    "Auto_v1": 0.0004,
+    "Auto_v2": 0.0025,
+    "v2_ci95": [
+      -0.0018,
+      0.0081
+    ],
+    "v2_hetero_route_frac": 0.15,
+    "p_v2_gt_v1": 0.36425304412841797,
+    "p_v2_gt_AuditedKMC": 0.0008028057622359402
+  },
+  "Cal-FarNorth": {
+    "Oracle": 0.0053,
+    "AlwaysOn": -0.6045,
+    "Audited_KMC": -0.0187,
+    "Auto_v1": -0.0004,
+    "Auto_v2": -0.0007,
+    "v2_ci95": [
+      -0.0007,
+      -0.0007
+    ],
+    "v2_hetero_route_frac": 0.0,
+    "p_v2_gt_v1": 0.9999514175826868,
+    "p_v2_gt_AuditedKMC": 1.811981201171875e-05
+  },
+  "Cal-HighIncome": {
+    "Oracle": 0.1335,
+    "AlwaysOn": -0.0444,
+    "Audited_KMC": 0.0928,
+    "Auto_v1": 0.0285,
+    "Auto_v2": 0.105,
+    "v2_ci95": [
+      0.0984,
+      0.1122
+    ],
+    "v2_hetero_route_frac": 1.0,
+    "p_v2_gt_v1": 9.5367431640625e-07,
+    "p_v2_gt_AuditedKMC": 0.12532664604148108
+  },
+  "Cal-SoCal-InDist": {
+    "Oracle": 0.1344,
+    "AlwaysOn": 0.0834,
+    "Audited_KMC": 0.0866,
+    "Auto_v1": 0.0858,
+    "Auto_v2": 0.0922,
+    "v2_ci95": [
+      0.0871,
+      0.0973
+    ],
+    "v2_hetero_route_frac": 0.45,
+    "p_v2_gt_v1": 0.0009927749633789062,
+    "p_v2_gt_AuditedKMC": 0.0009126470657383292
+  },
+  "Digits-Clean": {
+    "Oracle": 0.3281,
+    "AlwaysOn": 0.3274,
+    "Audited_KMC": 0.3221,
+    "Auto_v1": 0.3262,
+    "Auto_v2": 0.3261,
+    "v2_ci95": [
+      0.3223,
+      0.3298
+    ],
+    "v2_hetero_route_frac": 0.0,
+    "p_v2_gt_v1": 0.7836965036584458,
+    "p_v2_gt_AuditedKMC": 0.021279482622109172
+  },
+  "Digits-LabelSwap100%": {
+    "Oracle": 0.0002,
+    "AlwaysOn": -0.0088,
+    "Audited_KMC": -0.0088,
+    "Auto_v1": -0.0087,
+    "Auto_v2": -0.0065,
+    "v2_ci95": [
+      -0.0066,
+      -0.0064
+    ],
+    "v2_hetero_route_frac": 0.0,
+    "p_v2_gt_v1": 4.4224575106059504e-05,
+    "p_v2_gt_AuditedKMC": 9.5367431640625e-07
+  },
+  "Digits-Noise0.4": {
+    "Oracle": 0.2171,
+    "AlwaysOn": 0.1217,
+    "Audited_KMC": 0.1858,
+    "Auto_v1": 0.1347,
+    "Auto_v2": 0.1829,
+    "v2_ci95": [
+      0.175,
+      0.1902
+    ],
+    "v2_hetero_route_frac": 0.9,
+    "p_v2_gt_v1": 4.76837158203125e-06,
+    "p_v2_gt_AuditedKMC": 0.6639358523256644
+  },
+  "Digits-Noise0.8": {
+    "Oracle": 0.1093,
+    "AlwaysOn": 0.0158,
+    "Audited_KMC": 0.0794,
+    "Auto_v1": 0.03,
+    "Auto_v2": 0.0689,
+    "v2_ci95": [
+      0.0564,
+      0.0796
+    ],
+    "v2_hetero_route_frac": 0.8,
+    "p_v2_gt_v1": 6.67572021484375e-06,
+    "p_v2_gt_AuditedKMC": 0.929381363673556
+  },
+  "Digits-Rot30": {
+    "Oracle": 0.1591,
+    "AlwaysOn": -0.0156,
+    "Audited_KMC": 0.1267,
+    "Auto_v1": 0.0407,
+    "Auto_v2": 0.1267,
+    "v2_ci95": [
+      0.1186,
+      0.1344
+    ],
+    "v2_hetero_route_frac": 1.0,
+    "p_v2_gt_v1": 9.5367431640625e-07,
+    "p_v2_gt_AuditedKMC": 1.0
+  },
+  "Digits-Rot60": {
+    "Oracle": 0.0332,
+    "AlwaysOn": -0.2424,
+    "Audited_KMC": 0.0041,
+    "Auto_v1": 0.0003,
+    "Auto_v2": 0.0018,
+    "v2_ci95": [
+      -0.0002,
+      0.004
+    ],
+    "v2_hetero_route_frac": 0.35,
+    "p_v2_gt_v1": 0.3371114730834961,
+    "p_v2_gt_AuditedKMC": 0.9804620535634548
+  },
+  "Digits-Rot90": {
+    "Oracle": 0.0242,
+    "AlwaysOn": -0.2664,
+    "Audited_KMC": -0.0054,
+    "Auto_v1": -0.0002,
+    "Auto_v2": -0.0018,
+    "v2_ci95": [
+      -0.0034,
+      -0.0005
+    ],
+    "v2_hetero_route_frac": 0.2,
+    "p_v2_gt_v1": 0.9972095489501953,
+    "p_v2_gt_AuditedKMC": 0.007575695107290436
+  },
+  "_OVERALL_13_SHIFTS": {
+    "AlwaysOn": -0.1355,
+    "Audited_KMC": 0.0662,
+    "Auto_v1": 0.049,
+    "Auto_v2": 0.0692,
+    "Oracle": 0.0923
+  }
+}

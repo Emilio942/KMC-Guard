@@ -1,0 +1,74 @@
+[
+  {
+    "tool": "SymRegg",
+    "formula": "(0.81060649351641527*Ds - 0.061451647948668609)/L_y",
+    "z3_algebraic": true,
+    "pole_free": true,
+    "pole_witness": null,
+    "globally_positive": false,
+    "positivity_result": "sat",
+    "positivity_counterexample": {
+      "L_y": "1",
+      "Ds": "1/16",
+      "lam": "1/4",
+      "alpha": "1",
+      "/0": "[(1, 1) -> 1, else -> 0]"
+    },
+    "monotone_decreasing_Ly": false,
+    "mono_ly_result": "sat",
+    "mono_ly_ce": {
+      "L_y": "1",
+      "Ds": "1/16",
+      "lam": "1/4",
+      "alpha": "1",
+      "/0": "[(1, 1) -> 1, else -> 0]"
+    },
+    "monotone_increasing_Ds": true,
+    "mono_ds_result": "unsat",
+    "mono_ds_ce": null
+  },
+  {
+    "tool": "PhySO",
+    "formula": "0.156517642749666*Ds*(3.76378119740275*lam + 3.40190204224431)/L_y",
+    "z3_algebraic": true,
+    "pole_free": true,
+    "pole_witness": null,
+    "globally_positive": true,
+    "positivity_result": "unsat",
+    "positivity_counterexample": null,
+    "monotone_decreasing_Ly": true,
+    "mono_ly_result": "unsat",
+    "mono_ly_ce": null,
+    "monotone_increasing_Ds": true,
+    "mono_ds_result": "unsat",
+    "mono_ds_ce": null
+  },
+  {
+    "tool": "SymRegg(gen=2000)",
+    "formula": "(0.5923105493728154*Ds - 0.023747069047318936*L_y + 0.5923105493728154*lam)/L_y",
+    "z3_algebraic": true,
+    "pole_free": true,
+    "pole_witness": null,
+    "globally_positive": false,
+    "positivity_result": "sat",
+    "positivity_counterexample": {
+      "L_y": "1",
+      "Ds": "1/128",
+      "lam": "1/32",
+      "alpha": "1",
+      "/0": "[(1, 1) -> 1, else -> 0]"
+    },
+    "monotone_decreasing_Ly": true,
+    "mono_ly_result": "unsat",
+    "mono_ly_ce": null,
+    "monotone_increasing_Ds": true,
+    "mono_ds_result": "unsat",
+    "mono_ds_ce": null
+  },
+  {
+    "tool": "pykan",
+    "formula": "0.294224994095662*Ds + 0.100520563097626*L_y - 0.0140238583418921*alpha + 0.257738135286586*lam + (0.139983610852988*Ds - 0.373771001644908*L_y + 0.0220889786613065*alpha + 0.233108725173786*lam + 0.202955355408584)*(0.174281896326975*Ds - 0.00819368520298179*L_y + 0.000473986753195046*alpha + 0.195732383912617*lam + 0.244526160546311) + 0.635402833923976*exp(1.12667518160259*Ds - 2.08731172436697*L_y + 0.0198420323532811*alpha + 0.659688109771679*lam) - 0.105770967822486",
+    "z3_algebraic": false,
+    "note": "Non-rational (transcendental op exp); checked numerically on 100k grid"
+  }
+]

@@ -1,0 +1,310 @@
+{
+  "bug03_linear_nullspace": {
+    "old_Ly": 4.8,
+    "new_Ly": 5.5,
+    "old_invalid_cert_rate": 0.219,
+    "new_invalid_cert_rate": 0.0,
+    "old_max_violation": 0.28658,
+    "new_max_violation": 0.0
+  },
+  "bug04_offset_switch_jac": {
+    "connector_max_true_grad": 3.3802,
+    "connector_max_old_buggy_grad": 10.1974,
+    "connector_max_new_fixed_grad": 3.3802,
+    "old_max_abs_err": 7.4998,
+    "new_max_abs_err": 1.88e-06
+  },
+  "bug01_diabetes_old_leaked": [
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "AlwaysOn",
+      "net_mean": -0.09611328798840953,
+      "net_se": 0.013121944175657502,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": -1.110736521569514
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Audited-Subspace-KMC",
+      "net_mean": 0.02756865794194697,
+      "net_se": 0.0040902995849922165,
+      "chk_mean": 0.6094285714285713,
+      "fals_rate": 0.42857142857142855,
+      "gc_vs_euclid_ot": 0.31859814462356795
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Auto-Audited-KMC",
+      "net_mean": 0.012771888560434633,
+      "net_se": 0.002012161454095276,
+      "chk_mean": 0.38533333333333336,
+      "fals_rate": 0.0,
+      "gc_vs_euclid_ot": 0.1475987698516918
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Euclid-OracleTuned",
+      "net_mean": 0.0,
+      "net_se": 0.0,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.0
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Oracle",
+      "net_mean": 0.08653113148075631,
+      "net_se": 0.005144265384663718,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 1.0
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Sens-sec-OracleTuned",
+      "net_mean": 0.0,
+      "net_se": 0.0,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.0
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "SeqAudit",
+      "net_mean": 0.012771888560434633,
+      "net_se": 0.002012161454095276,
+      "chk_mean": 0.38533333333333336,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.1475987698516918
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Subspace-KMC-3Way",
+      "net_mean": 0.038716722486067875,
+      "net_se": 0.004532521244396899,
+      "chk_mean": 0.7503809523809524,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.44743113632667686
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "AlwaysOn",
+      "net_mean": -0.18767863384752198,
+      "net_se": 0.005613736233259257,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": -3.625110436243955
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Audited-Subspace-KMC",
+      "net_mean": 0.009568544568744185,
+      "net_se": 0.002182458284906904,
+      "chk_mean": 0.3932380952380952,
+      "fals_rate": 0.7285714285714285,
+      "gc_vs_euclid_ot": 0.18482141554803283
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Auto-Audited-KMC",
+      "net_mean": 0.0035298968876849857,
+      "net_se": 0.000532149002331573,
+      "chk_mean": 0.28980952380952385,
+      "fals_rate": 0.0,
+      "gc_vs_euclid_ot": 0.06818179450734985
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Euclid-OracleTuned",
+      "net_mean": 0.0,
+      "net_se": 0.0,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.0
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Oracle",
+      "net_mean": 0.05177183899588431,
+      "net_se": 0.002039031284567119,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 1.0
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Sens-sec-OracleTuned",
+      "net_mean": 0.0,
+      "net_se": 0.0,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.0
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "SeqAudit",
+      "net_mean": 0.0035298968876849857,
+      "net_se": 0.000532149002331573,
+      "chk_mean": 0.28980952380952385,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.06818179450734985
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Subspace-KMC-3Way",
+      "net_mean": -0.027505470020358296,
+      "net_se": 0.0031696232581552774,
+      "chk_mean": 0.6635238095238096,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": -0.5312824607707075
+    }
+  ],
+  "bug01_diabetes_new_leakfree_20seed": [
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "AlwaysOn",
+      "net_mean": -0.10084745658815304,
+      "net_se": 0.007514825779521539,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": -1.2312782415159609
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Audited-Subspace-KMC",
+      "net_mean": 0.026286582544959202,
+      "net_se": 0.0031905559409098816,
+      "chk_mean": 0.6796666666666666,
+      "fals_rate": 0.35,
+      "gc_vs_euclid_ot": 0.32094113452558504
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Auto-Audited-KMC",
+      "net_mean": 0.009795489278003909,
+      "net_se": 0.0013777538387487857,
+      "chk_mean": 0.37314285714285716,
+      "fals_rate": 0.0,
+      "gc_vs_euclid_ot": 0.1195962022350691
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Euclid-OracleTuned",
+      "net_mean": 0.0,
+      "net_se": 0.0,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.0
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Oracle",
+      "net_mean": 0.08190468505639208,
+      "net_se": 0.0035814094668260438,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 1.0
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Sens-sec-OracleTuned",
+      "net_mean": 7.66167505100406e-07,
+      "net_se": 7.66167505100406e-07,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 9.35437947869396e-06
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "SeqAudit",
+      "net_mean": 0.009795489278003909,
+      "net_se": 0.0013777538387487857,
+      "chk_mean": 0.37314285714285716,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.1195962022350691
+    },
+    {
+      "scenario": "C1-BMI-subpop-shift",
+      "policy": "Subspace-KMC-3Way",
+      "net_mean": 0.029058690890763288,
+      "net_se": 0.00344750145473327,
+      "chk_mean": 0.8351428571428571,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.35478667515485995
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "AlwaysOn",
+      "net_mean": -0.15061601397844743,
+      "net_se": 0.0071236307233598795,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": -2.2699809136231566
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Audited-Subspace-KMC",
+      "net_mean": 0.013735123111925655,
+      "net_se": 0.0017991038674417012,
+      "chk_mean": 0.5369523809523811,
+      "fals_rate": 0.65,
+      "gc_vs_euclid_ot": 0.2070063234763141
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Auto-Audited-KMC",
+      "net_mean": 0.00699362779514808,
+      "net_se": 0.0008772257689059582,
+      "chk_mean": 0.32228571428571434,
+      "fals_rate": 0.0,
+      "gc_vs_euclid_ot": 0.10540314534045662
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Euclid-OracleTuned",
+      "net_mean": 0.0,
+      "net_se": 0.0,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.0
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Oracle",
+      "net_mean": 0.06635122483829459,
+      "net_se": 0.0023030533850447116,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 1.0
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Sens-sec-OracleTuned",
+      "net_mean": 0.0,
+      "net_se": 0.0,
+      "chk_mean": 0.0,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.0
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "SeqAudit",
+      "net_mean": 0.00699362779514808,
+      "net_se": 0.0008772257689059582,
+      "chk_mean": 0.32228571428571434,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.10540314534045662
+    },
+    {
+      "scenario": "C2-assay-target-shift",
+      "policy": "Subspace-KMC-3Way",
+      "net_mean": 0.009669043834079323,
+      "net_se": 0.0032617579325541993,
+      "chk_mean": 0.8623809523809524,
+      "fals_rate": NaN,
+      "gc_vs_euclid_ot": 0.14572517474460905
+    }
+  ],
+  "time_s": 11.1
+}

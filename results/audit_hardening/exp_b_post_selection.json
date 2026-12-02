@@ -1,0 +1,13 @@
+{
+  "n_streams": 6000,
+  "emp_E_Z": 0.00965,
+  "n_falsified": 402,
+  "falsification_rate": 0.067,
+  "nominal_one_sided_bound": 0.025,
+  "old_reuse_cond_type1": 0.02488,
+  "new_split_cond_type1": 0.00249,
+  "inflation_factor": 10.0,
+  "old_violates_ville": false,
+  "new_satisfies_ville": true,
+  "time_s": 5.5
+}

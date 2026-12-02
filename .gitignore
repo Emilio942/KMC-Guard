@@ -1,0 +1,66 @@
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# Python bytecode, caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Test, lint & type-check caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Large regenerable raw experiment dumps, checkpoints & solver logs
+# (Summary tables, JSON ledgers, Phase 2-4 CSVs, and figures/ remain tracked.)
+results/synthetic/raw_*.csv
+results/synthetic/log_*.txt
+results/neural/raw_neural.csv
+results/phase3_symbolic/physo_logs/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

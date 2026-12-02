@@ -1,0 +1,76 @@
+{
+  "repro_checks": [
+    {
+      "label": "Phase 2 Auto-Regime (Thm 9)",
+      "cmd": ".venv12/bin/python src/exp_auto_regime.py",
+      "returncode": 0,
+      "passed": true,
+      "time_s": 3.65
+    },
+    {
+      "label": "Phase 3 Z3 Ledger (8/8)",
+      "cmd": ".venv_sym/bin/python src/phase3_symbolic/exp_z3_verify.py",
+      "returncode": 0,
+      "passed": true,
+      "time_s": 0.19
+    },
+    {
+      "label": "Phase 3 Cross-Verify Audit",
+      "cmd": ".venv_sym/bin/python src/phase3_symbolic/exp_cross_verify.py",
+      "returncode": 0,
+      "passed": true,
+      "time_s": 0.75
+    },
+    {
+      "label": "Phase 4 V1 Formal + 1M Check",
+      "cmd": ".venv_sym/bin/python src/phase4_verification/v1_formal_and_falsification.py",
+      "returncode": 0,
+      "passed": true,
+      "time_s": 1.02
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "area": "Formal Theory & Code Integrity",
+      "claim": "4-anchor KMC hierarchy, noisy-oracle threshold (lam+2*eta), Lipschitz misspec tightness (2*delta*Ly*rho0), 1M-point kmc.py falsification, and 10k-stream Ville Type-I validity",
+      "evidence": "9/9 Z3 PASS; 0/1,020,000 violations in src/kmc.py; Ville false-reject 0.0055..0.0120 <= 0.025 across 5 null distributions (10,000 streams)",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "C2",
+      "area": "Theorem 7 (Tangent-Plane Collapse)",
+      "claim": "Forward local linearization W_loc(fwd) collapses relative to W_sec at low output dim m while reverse W_loc(rev) does not",
+      "evidence": "20 seeds (r=8, d=32): m=1 collapse=0.0624 95% CI [0.0449, 0.0846], W_rev/W_fwd=10.10x, p=9.54e-07",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "C3",
+      "area": "Real-World Gating (2D CNN + 20,640 California Housing)",
+      "claim": "Audited KMC/Ville gating protects against real geographic & target-side shifts where Unsupervised W1 fails; Heterogeneity-Aware Auto-v2 fixes Auto-v1's heterogeneous blind spot",
+      "evidence": "Cal-BubbleCrash: W1=-0.3548 vs Auto=-0.0007 (p=9.54e-07); Overall 13 shifts x 20 seeds (260 runs): AlwaysOn=-0.1355, Auto-v1=+0.0490, Audited-KMC=+0.0662, Auto-v2=+0.0692 (75% of Oracle +0.0923)",
+      "status": "REFINED & CONFIRMED"
+    },
+    {
+      "id": "C4",
+      "area": "Tool: PySINDy + Safe-PySINDy Guard (15 seeds x 7 ODEs)",
+      "claim": "Post-bifurcation PySINDy replacement beats Fixed-Expert Oracle across structurally distinct ODEs (pitchfork, Hopf limit cycle, 3D chaos, transcendental pendulum), and Holdout-Validated Safe-PySINDy prevents high-noise/misspecified blowups",
+      "evidence": "Duffing +0.300 vs Oracle +0.028; VanDerPol +0.329 vs +0.004; Lorenz-Med +0.811 vs +0.134; Pendulum-LargeFourier +0.501 (all p=3.05e-5); Pendulum-PolyMisspec Safe +0.104 > Raw +0.076 (p=0.047)",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "C5",
+      "area": "Tools: PhySO vs SymRegg vs pykan (Multi-Seed + Hard F1)",
+      "claim": "Dimensional analysis in PhySO delivers multi-seed 400x unit-rescaling invariance even in the strongly nonlinear F1 regime, whereas unit-free SymRegg and pykan collapse OOD and pykan exhibits non-zero crash rates",
+      "evidence": "F1-Standard (8 PhySO / 15 SymRegg): PhySO 400x_med=0.9698, Z3=100% vs SymRegg 400x_med=-21.6115, Z3=60%; F1-HardNonlinear: PhySO R2_mean=0.9808, 400x_med=0.9828 vs SymRegg 400x_med=-41.7572 (p=2.45e-05) vs pykan 400x_med=-61629.3631, crash=40%",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "C6",
+      "area": "End-to-End Clean Reproducibility",
+      "claim": "Core Phase 2, Phase 3, and Phase 4 verification scripts re-run cleanly from fresh processes with zero errors",
+      "evidence": "4/4 clean subprocess re-runs passed",
+      "status": "CONFIRMED"
+    }
+  ]
+}

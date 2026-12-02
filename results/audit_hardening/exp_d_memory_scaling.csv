@@ -1,0 +1,5 @@
+n_queries,n_ref,unchunked_theoretical_mb,chunked_m1_peak_mb,chunked_m1_time_s,kdtree_m5_peak_mb,kdtree_m5_time_s,ram_reduction_m1,ram_reduction_m5
+1000,10000,228.9,78.2,0.062,20.4,0.131,2.9,11.2
+5000,10000,1144.4,78.2,0.306,21.7,0.629,14.6,52.6
+15000,10000,3433.2,78.4,0.911,23.7,1.891,43.8,144.7
+50000,10000,11444.1,78.9,3.069,30.7,6.17,145.0,373.2
